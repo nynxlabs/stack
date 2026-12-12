@@ -22,7 +22,7 @@ Our study toolkit. It turns class material into cheat sheets, [Anki](https://app
 
 The app where we talk with nezzy & nex, on desktop, tablet, and phone. It's the interface for [nynxkittens](#nynxkittens): conversations, alerts, and check-ins from the agent all arrive here. Agents can drive its interface too, opening chats and arranging tabs on any of our devices. Built on [Hermes WebUI](https://github.com/nesquena/hermes-webui).
 
-### <img src="icons/nynx_pfp_square_512_v5.webp" alt="" width="24" height="24" align="top">nynxkittens/
+### <img src="icons/nynx_pfp_transparent_512_v6.webp" alt="" width="24" height="24" align="top">nynxkittens/
 
 <sub>Since Feb 2026 · Python, AI Agents, Large Language Models (LLM)</sub>
 
@@ -40,6 +40,12 @@ Our browser on desktop, mobile, and Linux, compiled on our own machine. Agents d
 
 Our terminal app, one interface on desktop, tablet, and phone that brings the terminals from all our devices together in one place. Sessions keep running when we close the app, so we can start one on the desktop and pick it up on the phone, and on Android it can also open a shell on the device itself through [Termux](https://github.com/termux/termux-app). Training runs for [rl-adaptive-dbs](https://github.com/nynxlabs/rl-adaptive-dbs) open their logs in [tmux](https://github.com/tmux/tmux), and the coding agents [scratch](#scratch) launches can be watched there live from any screen if needed. Agents can read our sessions and help out, typing only with our approval. Built on [xterm.js](https://github.com/xtermjs/xterm.js).
 
+### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/prowl_v1.svg"><img src="icons/prowl_light_v1.svg" alt="" width="24" height="24" align="top"></picture>prowl/
+
+<sub>Since Oct 2026 · Linux, Systems Integration, Windows, macOS</sub>
+
+Our desktop environment. On an Apple Silicon MacBook Pro it's its own OS: Omarchy (Arch Linux + [Hyprland](https://github.com/hyprwm/Hyprland)) through [Asahi Linux](https://asahilinux.org/), dual-booting with macOS, with our whole stack running natively as arm64 builds cross-compiled on our main machine. On Windows and macOS it runs as a layer over the system: the same top island, bottom bar, and window-tiling keybinds, with [sunbeam](#sunbeam) doing the tiling. The top island is where messages and alerts from nezzy & nex slide in, on every screen. Built on [Omarchy](https://github.com/basecamp/omarchy).
+
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/purrxy_v1.svg"><img src="icons/purrxy_light_v1.svg" alt="" width="24" height="24" align="top"></picture>purrxy/
 
 <sub>Since Oct 2026 · TypeScript, Python, Systems Integration</sub>
@@ -51,6 +57,12 @@ Our communication proxy, connecting people and agents through shared communicati
 <sub>Since Jul 2026 · TypeScript, AI Agents, Software Architecture</sub>
 
 Desktop and mobile apps for handing off work to coding agents, where our bigger builds run, each in its own isolated worktree. Tabs sync across devices, alerts only go off when we aren't already watching, restarts wait for running work to finish, stuck agent sessions recover without freezing the rest, and finished work reports straight back to nezzy & nex. Agents can start, steer, and read threads in it too. Built on [Synara](https://github.com/Emanuele-web04/synara), itself built on [T3 Code](https://github.com/pingdotgg/t3code).
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/scruff_v1.svg"><img src="icons/scruff_light_v1.svg" alt="" width="24" height="24" align="top"></picture>scruff/
+
+<sub>Since Oct 2026 · Linux, Shell Scripting, Systems Administration</sub>
+
+Our job runner for heavy work: builds, test suites, training runs, and simulations. It picks each job up by the scruff of its neck, puts it in line, caps it, and makes it give way to everything else, so the apps we're using stay responsive while agents build and train in the background. When memory runs short it pauses the newest job instead of killing it and lets it go on once there's room. Jobs that fight over memory bandwidth share a few slots, the GPU goes to one job at a time, and tests get their own lane that never waits behind a build. Agents run all their heavy work through it, and one status command shows us what's running, waiting, or paused, and why. Each job runs as its own [systemd](https://systemd.io/) unit, capped and paused through Linux cgroups.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/sunbeam_v1.svg"><img src="icons/sunbeam_light_v1.svg" alt="" width="24" height="24" align="top"></picture>sunbeam/
 
