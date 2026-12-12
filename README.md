@@ -58,7 +58,7 @@ Our communication proxy, connecting people and agents through shared communicati
 
 Desktop and mobile apps for handing off work to coding agents, where our bigger builds run, each in its own isolated worktree. Tabs sync across devices, alerts only go off when we aren't already watching, restarts wait for running work to finish, stuck agent sessions recover without freezing the rest, and finished work reports straight back to nezzy & nex. Agents can start, steer, and read threads in it too. Built on [Synara](https://github.com/Emanuele-web04/synara), itself built on [T3 Code](https://github.com/pingdotgg/t3code).
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/scruff_v1.svg"><img src="icons/scruff_light_v1.svg" alt="" width="24" height="24" align="top"></picture>scruff/
+### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/scruff_v2.svg"><img src="icons/scruff_light_v2.svg" alt="" width="24" height="24" align="top"></picture>scruff/
 
 <sub>Since Oct 2026 · Linux, Shell Scripting, Systems Administration</sub>
 
