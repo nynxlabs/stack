@@ -60,7 +60,7 @@ Desktop and mobile apps for handing off work to coding agents, where our bigger 
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="icons/scruff_v2.svg"><img src="icons/scruff_light_v2.svg" alt="" width="24" height="24" align="top"></picture>scruff/
 
-<sub>Since Oct 2026 · Linux, Shell Scripting, Systems Administration</sub>
+<sub>Since Oct 2026 · Linux, Shell Scripting, System Administration</sub>
 
 Our job runner for heavy work: builds, test suites, training runs, and simulations. It picks each job up by the scruff of its neck, puts it in line, caps it, and makes it give way to everything else, so the apps we're using stay responsive while agents build and train in the background. When memory runs short it pauses the newest job instead of killing it and lets it go on once there's room. Jobs that fight over memory bandwidth share a few slots, the GPU goes to one job at a time, and tests get their own lane that never waits behind a build. Agents run all their heavy work through it, and one status command shows us what's running, waiting, or paused, and why. Each job runs as its own [systemd](https://systemd.io/) unit, capped and paused through Linux cgroups.
 
